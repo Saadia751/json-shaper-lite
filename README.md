@@ -7,7 +7,7 @@
   </a>
 </p>
 
-# json-shaper-lite
+# json-shaper-lite: convert key: value notes, CSV/TSV and Markdown tables to JSON
 
 <!-- tbt-top-cta -->
 [![Run it hosted, no install](https://img.shields.io/badge/Hosted%20%26%20pro%20options-tidybytetools.com-0b7285?style=for-the-badge)](https://tidybytetools.com/tools/json-shaper/?utm_source=github&utm_medium=readme_top_button&utm_campaign=json-shaper-lite)
@@ -21,10 +21,20 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/json-shaper-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/json-shaper-lite?label=version)](https://github.com/tidybytetools/json-shaper-lite/releases)
 [![PyPI](https://img.shields.io/pypi/v/json-shaper-lite)](https://pypi.org/project/json-shaper-lite/)
+[![Downloads](https://img.shields.io/pypi/dm/json-shaper-lite)](https://pypi.org/project/json-shaper-lite/)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/json-shaper-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/json-shaper-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/json-shaper-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/json-shaper-lite)
 
 Free tool that turns `key: value` notes, CSV/TSV and Markdown tables into clean JSON.
+
+## Quickstart (about 10 seconds)
+
+```bash
+pip install json-shaper-lite
+printf "Name: Ada\nAge: 36\nActive: yes" | json-shaper-lite
+```
+
+The output of a real run is in the example below.
 
 ## Example
 
@@ -198,6 +208,12 @@ python3 -m unittest discover tests
 ```
 
 The MCP tests are skipped if `mcp` is not installed.
+
+## Use it hosted / no install
+
+- **Free web tool, no install:** [Free table and notes to JSON tool in your browser](https://tidybytetools.com/tools/json-shaper/). It runs in your browser.
+- **Hosted API:** There is no Apify actor for this tool. The hosted option is the pay-per-call [JSON Shaper API on API.market](https://api.market/store/tidy-byte-tools/tidy-byte-tools-api).
+- **Local and free:** this package, on your own computer.
 
 ## FAQ
 

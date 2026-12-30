@@ -2,6 +2,12 @@
 
 What changed in json-shaper-lite, newest first.
 
+## 1.2.1 - 2026-12-29
+
+- README: search-phrase title, PyPI downloads badge, a 10-second quickstart and a "Use it hosted / no install" section linking the free web tool.
+- PyPI metadata: added project URLs for the free web tool, more keywords, and Python 3.14 and topic classifiers.
+- Includes the fix from #12 (merged earlier): empty Markdown table cells are kept when converting tables to JSON.
+
 ## 1.2.0 - 2026-12-15
 
 - **Much smaller install.** The `mcp` package is now an optional extra: `pip install "json-shaper-lite[mcp]"`. The basic install no longer pulls in about 30 MB of MCP code. The MCP server works the same when the extra is installed. Without it, `json-shaper-lite-mcp` prints what to install and stops.
