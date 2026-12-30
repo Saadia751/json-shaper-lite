@@ -6,7 +6,8 @@ What changed in json-shaper-lite, newest first.
 
 - README: search-phrase title, PyPI downloads badge, a 10-second quickstart and a "Use it hosted / no install" section linking the free web tool.
 - PyPI metadata: added project URLs for the free web tool, more keywords, and Python 3.14 and topic classifiers.
-- Includes the fix from #12 (merged earlier): empty Markdown table cells are kept when converting tables to JSON.
+- Empty Markdown table cells and rows of only empty cells or separators are kept when converting tables to JSON ([#12](https://github.com/tidybytetools/json-shaper-lite/pull/12)).
+- Thank you [YouBaoWW](https://github.com/YouBaoWW) for the fix and tests ([#12](https://github.com/tidybytetools/json-shaper-lite/pull/12)).
 
 ## 1.2.0 - 2026-12-15
 
